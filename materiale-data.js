@@ -5,10 +5,10 @@ window.SAJA_SHOW_CATALOG = false;
 // Kontaktet publike të dyqanit dhe profilit të punimeve.
 // Lidhjet bosh nuk shfaqen. Përdor URL të plota https://.
 window.SAJA_SITE = {
-  instagramStore: "https://www.instagram.com/saja.electric/",
+  instagramStore: "",
   instagramWork: "https://www.instagram.com/sajaelectric/",
-  storeAddress: "Rruga Azem Galica, Tiranë 1047, Albania",
-  storeMapUrl: "https://maps.app.goo.gl/2rAcBhPXrKkQiSWb8"
+  storeAddress: "",
+  storeMapUrl: ""
 };
 
 
