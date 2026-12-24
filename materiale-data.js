@@ -1,6 +1,6 @@
 "use strict";
 // true: seksioni dhe kategoritë shfaqen edhe kur nuk ka ende artikuj.
-window.SAJA_SHOW_CATALOG = true;
+window.SAJA_SHOW_CATALOG = false;
 
 // Kontaktet publike të dyqanit dhe profilit të punimeve.
 // Lidhjet bosh nuk shfaqen. Përdor URL të plota https://.
